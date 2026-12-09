@@ -1,6 +1,6 @@
 \<h1 align="center">Hi 👋, I'm Anvesh Hirve\</h1>
 
-\<h3 align="center">AI & Data Science Engineer | Machine Learning | Data Analytics\</h3>
+\<h3 align="center">AI & Data Science Engineer | Machine Learning | Data Analytics | Generative AI\</h3>
 
 \<p align="center">   \<a href="[https://github.com/AnveshAIEngineer](https://github.com/AnveshAIEngineer)">     \<img src="[https://img.shields.io/badge/GitHub-AnveshAIEngineer-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-AnveshAIEngineer-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.hackerrank.com/profile/anvesh_hirve_ai](https://www.hackerrank.com/profile/anvesh_hirve_ai)">     \<img src="[https://img.shields.io/badge/HackerRank-Anvesh_Hirve_AI-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-Anvesh_Hirve_AI-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/anvesh-hirve-873b90367/](https://www.linkedin.com/in/anvesh-hirve-873b90367/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Anvesh_Hirve-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Anvesh_Hirve-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
 
@@ -8,89 +8,84 @@
 
 ## 👨‍💻 About Me
 
-I'm **Anvesh Hirve**, an **AI & Data Science Engineer** focused on **Machine Learning, Data Analytics, and Generative AI**.
+I'm **Anvesh Hirve**, an **AI & Data Science Engineer** with a focus on **Machine Learning, Data Analytics, and Generative AI**.
 
-I enjoy working with real-world datasets, performing exploratory data analysis, building machine learning models, creating dashboards, and developing practical AI-powered solutions.
+I enjoy transforming raw data into meaningful insights, developing predictive machine learning models, building interactive dashboards, and exploring practical applications of AI.
+
+My approach is centered around **hands-on learning, real-world datasets, and building end-to-end projects**.
 
 - 🐍 Strong foundation in **Python, SQL, and Data Analysis**
-- 📊 Experienced in **EDA, Data Cleaning, Feature Engineering, and Data Visualization**
-- 🤖 Hands-on experience building **Machine Learning models for Regression and Classification**
-- 📈 Experienced with **Power BI, Excel, DAX, and Power Query**
-- 🧠 Learning and applying **Deep Learning, NLP, and Generative AI**
+- 📊 Experience with **EDA, Data Cleaning, Feature Engineering, and Data Visualization**
+- 🤖 Hands-on experience with **Machine Learning for Regression and Classification**
+- 📈 Experience building dashboards using **Power BI, DAX, Power Query, and Excel**
+- 🧠 Exploring **Deep Learning, NLP, and Generative AI**
 - 🔎 Interested in **LLMs, RAG, Embeddings, Vector Databases, and AI Agents**
-- 🌐 Hands-on experience with **Web Scraping and real-world datasets**
-- 🚀 Focused on building practical projects that solve real-world problems
+- 🌐 Experience with **Web Scraping and real-world datasets**
+- 🚀 Focused on building practical, data-driven solutions
 
 ---
 
 # 🛠️ Technical Skills
 
-## 💻 Programming & Databases
+### 💻 Programming & Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,mysql](https://skillicons.dev/icons?i=python,mysql)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,mysql](https://skillicons.dev/icons?i=python,mysql)" />
+\</p>
 
 **Python • SQL • MySQL**
 
 ---
 
-## 📊 Data Analysis
+### 📊 Data Analysis & Visualization
 
-**Pandas • NumPy • Data Cleaning • Data Preprocessing • Exploratory Data Analysis • Statistical Analysis • Correlation Analysis • Trend Analysis**
+**Pandas • NumPy • Data Cleaning • Data Preprocessing • EDA • Statistical Analysis • Correlation Analysis • Trend Analysis**
 
----
-
-## 📈 Data Visualization & BI
-
-**Matplotlib • Seaborn • Power BI • DAX • Power Query • Excel**
-
-**Excel:** Data Cleaning • Pivot Tables • Lookups • Charts • Basic Analysis
-
-**Power BI:** Data Modeling • Power Query • DAX • KPI Development • Interactive Dashboards
+**Matplotlib • Seaborn**
 
 ---
 
-## 🤖 Machine Learning
+### 📈 Business Intelligence
+
+**Power BI • DAX • Power Query • Excel**
+
+- Data Modeling
+- Interactive Dashboards
+- KPI Development
+- Data Transformation
+- Pivot Tables
+- Lookup Functions
+- Data Visualization
+
+---
+
+### 🤖 Machine Learning
 
 **Scikit-learn • Regression • Classification • Clustering**
 
-### Machine Learning Algorithms
+**Algorithms**
 
-- Linear Regression
-- Logistic Regression
-- Decision Tree
-- Random Forest
-- K-Nearest Neighbors
-- Support Vector Machine
-- K-Means Clustering
+`Linear Regression` `Logistic Regression` `Decision Tree` `Random Forest`
+`KNN` `SVM` `K-Means`
 
-### ML Techniques
+**Techniques**
 
-- Train-Test Split
-- Feature Engineering
-- Feature Selection
-- RFE
-- Data Scaling
-- Encoding
-- Cross-Validation
-- Hyperparameter Tuning
-- GridSearchCV
-- RandomizedSearchCV
-- Overfitting / Underfitting Analysis
-- Model Evaluation
+`Feature Engineering` `Feature Selection` `RFE` `Scaling` `Encoding`
+`Cross-Validation` `Hyperparameter Tuning` `GridSearchCV` `RandomizedSearchCV`
+`Overfitting / Underfitting Analysis` `Model Evaluation`
 
-### Evaluation Metrics
+**Evaluation**
 
-**MAE • MSE • RMSE • R² • Adjusted R² • Accuracy • Precision • Recall • F1-Score • Confusion Matrix**
+`MAE` `MSE` `RMSE` `R²` `Adjusted R²`
+`Accuracy` `Precision` `Recall` `F1-Score` `Confusion Matrix`
 
 ---
 
-## 🧠 Deep Learning
+### 🧠 Deep Learning
 
 **TensorFlow • Keras • Artificial Neural Networks (ANN)**
 
-Currently building knowledge in:
-
-- Neural Networks
+- Neural Network Fundamentals
 - Activation Functions
 - Forward Propagation
 - Backpropagation
@@ -100,25 +95,23 @@ Currently building knowledge in:
 
 ---
 
-## 📝 NLP & Generative AI
+### 📝 NLP & Generative AI
 
-**NLP • Large Language Models (LLMs) • Prompt Engineering • LangChain • RAG • Embeddings • Vector Databases • Tool Calling • AI Agents • Ollama**
-
----
-
-## 🌐 Web Scraping
-
-**BeautifulSoup • Requests • Regex • HTML Parsing • Web Scraping**
+**NLP • LLMs • Prompt Engineering • LangChain • RAG • Embeddings • Vector Databases • Tool Calling • AI Agents • Ollama**
 
 ---
 
-## 🛠️ Developer Tools
+### 🌐 Web Scraping
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker](https://skillicons.dev/icons?i=git,github,vscode,docker)" />
-\</p>
+**BeautifulSoup • Requests • Regex • HTML Parsing**
 
-**Jupyter Notebook • Git • GitHub • VS Code • Docker • Streamlit**
+---
+
+### 🛠️ Tools & Technologies
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker](https://skillicons.dev/icons?i=git,github,vscode,docker)" /> \</p>
+
+**Jupyter Notebook • Git • GitHub • VS Code • Docker • Streamlit • Joblib**
 
 ---
 
@@ -126,163 +119,169 @@ Currently building knowledge in:
 
 ## 💳 Credit Card Default Risk Prediction
 
-A machine learning classification project designed to predict whether a credit card customer is likely to default on their payment.
+**Machine Learning Classification | Streamlit Application**
 
-### 🔍 Key Work
+A machine learning system designed to predict the probability of credit card default based on customer financial and payment behavior.
 
-- Performed **EDA and data preprocessing**
-- Analyzed customer payment behavior
-- Created domain-based features such as:
-  - Bill Utilization
-  - Payment Ratio
-  - Total Bill Amount
-  - Total Payment Amount
-  - Delayed Months
-  - Maximum Delay
-  - Overall Payment Ratio
+### Key Contributions
+
+- Performed **EDA, preprocessing, and data validation**
+- Engineered domain-specific financial features
+- Created features including **Bill Utilization, Payment Ratio, Total Payments, Total Bills, Delayed Months, and Overall Payment Ratio**
 - Compared multiple classification algorithms
-- Used **RFE for feature selection**
+- Applied **Recursive Feature Elimination (RFE)**
 - Performed **hyperparameter tuning**
 - Evaluated models using **Precision, Recall, F1-Score, Accuracy, and Confusion Matrix**
-- Selected **F1-Score** as an important metric because of the class imbalance and cost of missing default cases
-- Developed a **Streamlit prediction application**
-- Added customer risk classification based on predicted default probability
+- Focused on **F1-Score** due to class imbalance and the importance of identifying default cases
+- Developed an interactive **Streamlit prediction application**
+- Implemented probability-based **Low / Medium / High risk classification**
 
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Streamlit, Joblib
+**Tech Stack:**
+`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Seaborn` `Streamlit` `Joblib`
 
 ---
 
-## 🚀 Near-Earth Object (NEO) Hazard Prediction
+## 🚀 Near-Earth Object Hazard Prediction
 
-A machine learning classification project focused on identifying whether a Near-Earth Object is potentially hazardous based on its orbital and physical characteristics.
+**Machine Learning Classification | Exploratory Data Analysis**
 
-### 🔍 Key Work
+A machine learning project focused on identifying potentially hazardous Near-Earth Objects using orbital and physical characteristics.
+
+### Key Contributions
 
 - Performed data cleaning and preprocessing
 - Conducted univariate and bivariate analysis
-- Analyzed numerical feature distributions and skewness
-- Visualized relationships between orbital characteristics and hazard status
+- Analyzed numerical distributions and skewness
+- Investigated relationships between orbital characteristics and hazard status
 - Performed correlation analysis
-- Prepared categorical/boolean target data for machine learning
-- Explored relationships between:
+- Prepared boolean target variables for machine learning
+- Analyzed relationships involving:
   - Relative Velocity
   - Miss Distance
   - Absolute Magnitude
   - Orbiting Body
   - Hazardous Status
 
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
+**Tech Stack:**
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Scikit-learn`
 
 ---
 
 ## 💻 Laptop Price Prediction
 
-A regression machine learning project focused on predicting laptop prices using hardware specifications.
+**Machine Learning Regression**
 
-### 🔍 Key Work
+A regression project developed to predict laptop prices based on hardware specifications.
 
-- Performed EDA and data preprocessing
-- Selected relevant numerical features
+### Key Contributions
+
+- Performed EDA and preprocessing
+- Selected relevant predictive features
 - Applied train-test splitting
-- Compared regression approaches
 - Implemented **KNN Regression**
-- Performed model evaluation using:
+- Evaluated different values of K
+- Evaluated model performance using:
   - MAE
   - MSE
   - RMSE
   - R²
   - Adjusted R²
-- Performed hyperparameter evaluation to identify an appropriate K value
 
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+**Tech Stack:**
+`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Seaborn`
 
 ---
 
 ## 🚗 Used Car Market Analysis
 
-An exploratory data analysis project using real-world used-car data to understand pricing and market trends.
+**Exploratory Data Analysis | Web Scraping**
 
-### 🔍 Analysis Areas
+An analysis of real-world used-car data to identify pricing patterns and market trends.
+
+### Analysis Areas
 
 - Brand-wise pricing
 - Mileage
-- Fuel type
+- Fuel Type
 - Transmission
 - Ownership
 - Vehicle characteristics
 - Price trends
 - Market patterns
 
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, BeautifulSoup, Requests, Regex
+**Tech Stack:**
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `BeautifulSoup` `Requests` `Regex`
 
 ---
 
 ## 🏍️ Bike Market Analysis
 
-A web scraping and exploratory data analysis project using motorcycle data.
+**Web Scraping | Exploratory Data Analysis**
 
-### 🔍 Analysis Areas
+A data-driven analysis of motorcycle listings to understand pricing, specifications, ratings, and market trends.
 
-- Bike brands
-- Price
+### Analysis Areas
+
+- Brand comparison
+- Pricing
 - Mileage
 - Engine capacity
 - Ratings
 - Market trends
-- Brand comparisons
 
-**Technologies:** Python, BeautifulSoup, Requests, Regex, Pandas, NumPy, Matplotlib, Seaborn
-
----
-
-## 📊 Laptop Market Analysis
-
-A data analysis project focused on understanding laptop pricing, specifications, brands, discounts, and market segments.
-
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn
+**Tech Stack:**
+`Python` `BeautifulSoup` `Requests` `Regex` `Pandas` `NumPy` `Matplotlib` `Seaborn`
 
 ---
 
-# 📚 Certifications & Learning
+## 💻 Laptop Market Analysis
 
-- 🎓 **Google Cloud Generative AI Leader** — Coursera
-- 📊 **Google Data Analytics** — Coursera
-- 🤖 Machine Learning & Applied Data Science Projects
-- 🧠 Deep Learning & Artificial Neural Networks
-- 📝 NLP & Generative AI
+**Data Analysis | Market Insights**
+
+An exploratory analysis of laptop products focused on pricing, specifications, brands, discounts, and market segmentation.
+
+**Tech Stack:**
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
 
 ---
 
-# 🌱 Currently Learning
+# 🎓 Certifications
 
-- Advanced Machine Learning
-- Deep Learning
-- NLP
-- Generative AI
+- **Google Cloud Generative AI Leader** — Coursera
+- **Google Data Analytics** — Coursera
+
+---
+
+# 📚 Current Focus
+
+I'm currently expanding my knowledge across:
+
+**Machine Learning → Deep Learning → NLP → Generative AI**
+
+with particular interest in:
+
 - LLM Applications
-- RAG Systems
+- Retrieval-Augmented Generation (RAG)
+- Embeddings & Vector Databases
 - LangChain
 - AI Agents
+- Deep Learning
 - Advanced Data Analytics
 - Power BI & DAX
 
 ---
 
-# 🎯 What I Want to Build
+# 🎯 Career Interests
 
-```text
-Data → Analysis → Insights → Machine Learning → AI Solutions
-```
+I'm interested in opportunities related to:
 
-I am particularly interested in building projects that combine:
-
-**Data Analytics + Machine Learning + Generative AI**
+**Machine Learning Engineer • AI Engineer • Data Scientist • Data Analyst • Python Developer**
 
 ---
 
 # 📫 Connect With Me
 
-\<p align="left">
+\<p align="center">
 &#x20; \<a href="[https://github.com/AnveshAIEngineer](https://github.com/AnveshAIEngineer)">
 &#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
 &#x20; \</a>
@@ -296,4 +295,4 @@ I am particularly interested in building projects that combine:
 
 ---
 
-\<h3 align="center">🚀 Learning • Building • Analyzing • Innovating 🚀\</h3>
+\<h3 align="center">Building with Data • Learning AI • Solving Problems 🚀\</h3>
