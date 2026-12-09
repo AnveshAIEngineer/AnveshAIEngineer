@@ -35,8 +35,6 @@ My approach is centered around **hands-on learning, real-world datasets, and end
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Python • SQL • MySQL**
-
 ---
 
 ### 📊 Data Analysis & Visualization
@@ -44,96 +42,92 @@ My approach is centered around **hands-on learning, real-world datasets, and end
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
-
-**Data Cleaning • Data Preprocessing • EDA • Statistical Analysis • Correlation Analysis • Trend Analysis**
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white)
+![Data Cleaning](https://img.shields.io/badge/Data%20Cleaning-4C72B0?style=flat-square&logo=databricks&logoColor=white)
+![Data Preprocessing](https://img.shields.io/badge/Data%20Preprocessing-3776AB?style=flat-square&logo=python&logoColor=white)
+![EDA](https://img.shields.io/badge/EDA-4C72B0?style=flat-square&logo=plotly&logoColor=white)
+![Statistical Analysis](https://img.shields.io/badge/Statistical%20Analysis-4C72B0?style=flat-square&logo=googleanalytics&logoColor=white)
+![Correlation Analysis](https://img.shields.io/badge/Correlation%20Analysis-4C72B0?style=flat-square&logo=googleanalytics&logoColor=white)
+![Trend Analysis](https://img.shields.io/badge/Trend%20Analysis-4C72B0?style=flat-square&logo=googleanalytics&logoColor=white)
 
 ---
 
 ### 📈 Business Intelligence
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-512BD4?style=flat-square&logo=powerbi&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=flat-square&logo=microsoft&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-
-**Power BI • DAX • Power Query • Excel**
-
-- Data Modeling
-- Interactive Dashboards
-- KPI Development
-- Data Transformation
-- Pivot Tables
-- Lookup Functions
-- Data Visualization
+![Data Modeling](https://img.shields.io/badge/Data%20Modeling-217346?style=flat-square&logo=powerbi&logoColor=white)
+![Interactive Dashboards](https://img.shields.io/badge/Interactive%20Dashboards-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![KPI Development](https://img.shields.io/badge/KPI%20Development-217346?style=flat-square&logo=powerbi&logoColor=white)
+![Data Transformation](https://img.shields.io/badge/Data%20Transformation-217346?style=flat-square&logo=powerquery&logoColor=white)
+![Pivot Tables](https://img.shields.io/badge/Pivot%20Tables-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Lookup Functions](https://img.shields.io/badge/Lookup%20Functions-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Data Visualization](https://img.shields.io/badge/Data%20Visualization-4C72B0?style=flat-square&logo=powerbi&logoColor=white)
 
 ---
 
 ### 🤖 Machine Learning
 
 ![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Regression](https://img.shields.io/badge/Regression-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Classification](https://img.shields.io/badge/Classification-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Clustering](https://img.shields.io/badge/Clustering-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 
-**Regression • Classification • Clustering**
+![Linear Regression](https://img.shields.io/badge/Linear%20Regression-3776AB?style=flat-square&logo=python&logoColor=white)
+![Logistic Regression](https://img.shields.io/badge/Logistic%20Regression-3776AB?style=flat-square&logo=python&logoColor=white)
+![Decision Tree](https://img.shields.io/badge/Decision%20Tree-3776AB?style=flat-square&logo=python&logoColor=white)
+![Random Forest](https://img.shields.io/badge/Random%20Forest-3776AB?style=flat-square&logo=python&logoColor=white)
+![KNN](https://img.shields.io/badge/KNN-3776AB?style=flat-square&logo=python&logoColor=white)
+![SVM](https://img.shields.io/badge/SVM-3776AB?style=flat-square&logo=python&logoColor=white)
+![K Means](https://img.shields.io/badge/K--Means-3776AB?style=flat-square&logo=python&logoColor=white)
 
-**Algorithms**
+![Feature Engineering](https://img.shields.io/badge/Feature%20Engineering-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Feature Selection](https://img.shields.io/badge/Feature%20Selection-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![RFE](https://img.shields.io/badge/RFE-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Scaling](https://img.shields.io/badge/Scaling-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Encoding](https://img.shields.io/badge/Encoding-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Cross Validation](https://img.shields.io/badge/Cross--Validation-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Hyperparameter Tuning](https://img.shields.io/badge/Hyperparameter%20Tuning-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![GridSearchCV](https://img.shields.io/badge/GridSearchCV-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![RandomizedSearchCV](https://img.shields.io/badge/RandomizedSearchCV-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Overfitting](https://img.shields.io/badge/Overfitting%20Analysis-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Underfitting](https://img.shields.io/badge/Underfitting%20Analysis-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Model Evaluation](https://img.shields.io/badge/Model%20Evaluation-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 
-`Linear Regression` `Logistic Regression` `Decision Tree` `Random Forest`  
-`KNN` `SVM` `K-Means`
-
-**Techniques**
-
-`Feature Engineering` `Feature Selection` `RFE` `Scaling` `Encoding`  
-`Cross-Validation` `Hyperparameter Tuning` `GridSearchCV` `RandomizedSearchCV`  
-`Overfitting / Underfitting Analysis` `Model Evaluation`
-
-**Evaluation Metrics**
-
-`MAE` `MSE` `RMSE` `R²` `Adjusted R²`  
-`Accuracy` `Precision` `Recall` `F1-Score` `Confusion Matrix`
-
----
-
-### 🧠 Deep Learning
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-
-**TensorFlow • Keras • Artificial Neural Networks (ANN)**
-
-- Neural Network Fundamentals
-- Activation Functions
-- Forward Propagation
-- Backpropagation
-- Loss Functions
-- Optimizers
-- Model Training & Evaluation
-
----
-
-### 📝 NLP & Generative AI
-
-**NLP • LLMs • Prompt Engineering • LangChain • RAG • Embeddings • Vector Databases • Tool Calling • AI Agents • Ollama**
+![MAE](https://img.shields.io/badge/MAE-607D8B?style=flat-square&logo=python&logoColor=white)
+![MSE](https://img.shields.io/badge/MSE-607D8B?style=flat-square&logo=python&logoColor=white)
+![RMSE](https://img.shields.io/badge/RMSE-607D8B?style=flat-square&logo=python&logoColor=white)
+![R2](https://img.shields.io/badge/R²-607D8B?style=flat-square&logo=python&logoColor=white)
+![Adjusted R2](https://img.shields.io/badge/Adjusted%20R²-607D8B?style=flat-square&logo=python&logoColor=white)
+![Accuracy](https://img.shields.io/badge/Accuracy-607D8B?style=flat-square&logo=python&logoColor=white)
+![Precision](https://img.shields.io/badge/Precision-607D8B?style=flat-square&logo=python&logoColor=white)
+![Recall](https://img.shields.io/badge/Recall-607D8B?style=flat-square&logo=python&logoColor=white)
+![F1 Score](https://img.shields.io/badge/F1--Score-607D8B?style=flat-square&logo=python&logoColor=white)
+![Confusion Matrix](https://img.shields.io/badge/Confusion%20Matrix-607D8B?style=flat-square&logo=python&logoColor=white)
 
 ---
 
 ### 🌐 Web Scraping
 
-![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-4B8BBE?style=flat-square)
-![Requests](https://img.shields.io/badge/Requests-20232A?style=flat-square)
-
-**BeautifulSoup • Requests • Regex • HTML Parsing**
+![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-4B8BBE?style=flat-square&logo=python&logoColor=white)
+![Requests](https://img.shields.io/badge/Requests-20232A?style=flat-square&logo=python&logoColor=white)
+![Regex](https://img.shields.io/badge/Regex-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML Parsing](https://img.shields.io/badge/HTML%20Parsing-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Web Scraping](https://img.shields.io/badge/Web%20Scraping-3776AB?style=flat-square&logo=python&logoColor=white)
 
 ---
 
 ### 🛠️ Tools & Technologies
 
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-**Jupyter Notebook • Git • GitHub • VS Code • Docker • Streamlit • Joblib**
-
----
+![Joblib](https://img.shields.io/badge/Joblib-3776AB?style=flat-square&logo=python&logoColor=white)
 
 # 🚀 Featured Projects
 
@@ -158,32 +152,6 @@ A machine learning system designed to predict the probability of credit card def
 
 **Tech Stack:**  
 `Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Seaborn` `Streamlit` `Joblib`
-
----
-
-## 🚀 Near-Earth Object Hazard Prediction
-
-**Machine Learning Classification | Exploratory Data Analysis**
-
-A machine learning project focused on identifying potentially hazardous Near-Earth Objects using orbital and physical characteristics.
-
-### Key Contributions
-
-- Performed data cleaning and preprocessing
-- Conducted univariate and bivariate analysis
-- Analyzed numerical distributions and skewness
-- Investigated relationships between orbital characteristics and hazard status
-- Performed correlation analysis
-- Prepared boolean target variables for machine learning
-- Analyzed relationships involving:
-  - Relative Velocity
-  - Miss Distance
-  - Absolute Magnitude
-  - Orbiting Body
-  - Hazardous Status
-
-**Tech Stack:**  
-`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Scikit-learn`
 
 ---
 
