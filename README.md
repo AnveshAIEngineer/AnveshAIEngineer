@@ -155,31 +155,6 @@ A machine learning system designed to predict the probability of credit card def
 
 ---
 
-## 💻 Laptop Price Prediction
-
-**Machine Learning Regression**
-
-A regression project developed to predict laptop prices based on hardware specifications.
-
-### Key Contributions
-
-- Performed EDA and preprocessing
-- Selected relevant predictive features
-- Applied train-test splitting
-- Implemented **KNN Regression**
-- Evaluated different values of K
-- Evaluated model performance using:
-  - MAE
-  - MSE
-  - RMSE
-  - R²
-  - Adjusted R²
-
-**Tech Stack:**  
-`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Seaborn`
-
----
-
 ## 🚗 Used Car Market Analysis
 
 **Exploratory Data Analysis | Web Scraping**
