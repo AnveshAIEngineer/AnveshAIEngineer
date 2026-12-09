@@ -1,25 +1,27 @@
-\<h1 align="center">Hi 👋, I'm Anvesh Hirve\</h1>
+# 👋 Hi, I'm Anvesh Hirve
 
-\<h3 align="center">AI & Data Science Engineer | Machine Learning | Data Analytics | Generative AI\</h3>
+### AI & Data Science Engineer | Machine Learning | Data Analytics | Generative AI
 
-\<p align="center">   \<a href="[https://github.com/AnveshAIEngineer](https://github.com/AnveshAIEngineer)">     \<img src="[https://img.shields.io/badge/GitHub-AnveshAIEngineer-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-AnveshAIEngineer-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.hackerrank.com/profile/anvesh_hirve_ai](https://www.hackerrank.com/profile/anvesh_hirve_ai)">     \<img src="[https://img.shields.io/badge/HackerRank-Anvesh_Hirve_AI-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-Anvesh_Hirve_AI-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/anvesh-hirve-873b90367/](https://www.linkedin.com/in/anvesh-hirve-873b90367/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Anvesh_Hirve-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Anvesh_Hirve-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-AnveshAIEngineer-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnveshAIEngineer)
+[![HackerRank](https://img.shields.io/badge/HackerRank-Anvesh_Hirve_AI-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/anvesh_hirve_ai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anvesh_Hirve-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anvesh-hirve-873b90367/)
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm **Anvesh Hirve**, an **AI & Data Science Engineer** with a focus on **Machine Learning, Data Analytics, and Generative AI**.
+I'm **Anvesh Hirve**, an **AI & Data Science Engineer** focused on **Machine Learning, Data Analytics, and Generative AI**.
 
 I enjoy transforming raw data into meaningful insights, developing predictive machine learning models, building interactive dashboards, and exploring practical applications of AI.
 
-My approach is centered around **hands-on learning, real-world datasets, and building end-to-end projects**.
+My approach is centered around **hands-on learning, real-world datasets, and end-to-end project development**.
 
 - 🐍 Strong foundation in **Python, SQL, and Data Analysis**
 - 📊 Experience with **EDA, Data Cleaning, Feature Engineering, and Data Visualization**
 - 🤖 Hands-on experience with **Machine Learning for Regression and Classification**
-- 📈 Experience building dashboards using **Power BI, DAX, Power Query, and Excel**
-- 🧠 Exploring **Deep Learning, NLP, and Generative AI**
-- 🔎 Interested in **LLMs, RAG, Embeddings, Vector Databases, and AI Agents**
+- 📈 Experience with **Power BI, DAX, Power Query, and Excel**
+- 🧠 Developing skills in **Deep Learning, NLP, and Generative AI**
+- 🔎 Exploring **LLMs, RAG, Embeddings, Vector Databases, and AI Agents**
 - 🌐 Experience with **Web Scraping and real-world datasets**
 - 🚀 Focused on building practical, data-driven solutions
 
@@ -29,9 +31,9 @@ My approach is centered around **hands-on learning, real-world datasets, and bui
 
 ### 💻 Programming & Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,mysql](https://skillicons.dev/icons?i=python,mysql)" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **Python • SQL • MySQL**
 
@@ -39,13 +41,19 @@ My approach is centered around **hands-on learning, real-world datasets, and bui
 
 ### 📊 Data Analysis & Visualization
 
-**Pandas • NumPy • Data Cleaning • Data Preprocessing • EDA • Statistical Analysis • Correlation Analysis • Trend Analysis**
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
 
-**Matplotlib • Seaborn**
+**Data Cleaning • Data Preprocessing • EDA • Statistical Analysis • Correlation Analysis • Trend Analysis**
 
 ---
 
 ### 📈 Business Intelligence
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 **Power BI • DAX • Power Query • Excel**
 
@@ -61,27 +69,32 @@ My approach is centered around **hands-on learning, real-world datasets, and bui
 
 ### 🤖 Machine Learning
 
-**Scikit-learn • Regression • Classification • Clustering**
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+
+**Regression • Classification • Clustering**
 
 **Algorithms**
 
-`Linear Regression` `Logistic Regression` `Decision Tree` `Random Forest`
+`Linear Regression` `Logistic Regression` `Decision Tree` `Random Forest`  
 `KNN` `SVM` `K-Means`
 
 **Techniques**
 
-`Feature Engineering` `Feature Selection` `RFE` `Scaling` `Encoding`
-`Cross-Validation` `Hyperparameter Tuning` `GridSearchCV` `RandomizedSearchCV`
+`Feature Engineering` `Feature Selection` `RFE` `Scaling` `Encoding`  
+`Cross-Validation` `Hyperparameter Tuning` `GridSearchCV` `RandomizedSearchCV`  
 `Overfitting / Underfitting Analysis` `Model Evaluation`
 
-**Evaluation**
+**Evaluation Metrics**
 
-`MAE` `MSE` `RMSE` `R²` `Adjusted R²`
+`MAE` `MSE` `RMSE` `R²` `Adjusted R²`  
 `Accuracy` `Precision` `Recall` `F1-Score` `Confusion Matrix`
 
 ---
 
 ### 🧠 Deep Learning
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 
 **TensorFlow • Keras • Artificial Neural Networks (ANN)**
 
@@ -103,13 +116,20 @@ My approach is centered around **hands-on learning, real-world datasets, and bui
 
 ### 🌐 Web Scraping
 
+![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-4B8BBE?style=flat-square)
+![Requests](https://img.shields.io/badge/Requests-20232A?style=flat-square)
+
 **BeautifulSoup • Requests • Regex • HTML Parsing**
 
 ---
 
 ### 🛠️ Tools & Technologies
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker](https://skillicons.dev/icons?i=git,github,vscode,docker)" /> \</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 **Jupyter Notebook • Git • GitHub • VS Code • Docker • Streamlit • Joblib**
 
@@ -131,12 +151,12 @@ A machine learning system designed to predict the probability of credit card def
 - Compared multiple classification algorithms
 - Applied **Recursive Feature Elimination (RFE)**
 - Performed **hyperparameter tuning**
-- Evaluated models using **Precision, Recall, F1-Score, Accuracy, and Confusion Matrix**
-- Focused on **F1-Score** due to class imbalance and the importance of identifying default cases
+- Evaluated models using **Accuracy, Precision, Recall, F1-Score, and Confusion Matrix**
+- Focused on **F1-Score** because of class imbalance and the importance of identifying default cases
 - Developed an interactive **Streamlit prediction application**
 - Implemented probability-based **Low / Medium / High risk classification**
 
-**Tech Stack:**
+**Tech Stack:**  
 `Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Seaborn` `Streamlit` `Joblib`
 
 ---
@@ -162,7 +182,7 @@ A machine learning project focused on identifying potentially hazardous Near-Ear
   - Orbiting Body
   - Hazardous Status
 
-**Tech Stack:**
+**Tech Stack:**  
 `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Scikit-learn`
 
 ---
@@ -187,7 +207,7 @@ A regression project developed to predict laptop prices based on hardware specif
   - R²
   - Adjusted R²
 
-**Tech Stack:**
+**Tech Stack:**  
 `Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Seaborn`
 
 ---
@@ -209,7 +229,7 @@ An analysis of real-world used-car data to identify pricing patterns and market 
 - Price trends
 - Market patterns
 
-**Tech Stack:**
+**Tech Stack:**  
 `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `BeautifulSoup` `Requests` `Regex`
 
 ---
@@ -229,7 +249,7 @@ A data-driven analysis of motorcycle listings to understand pricing, specificati
 - Ratings
 - Market trends
 
-**Tech Stack:**
+**Tech Stack:**  
 `Python` `BeautifulSoup` `Requests` `Regex` `Pandas` `NumPy` `Matplotlib` `Seaborn`
 
 ---
@@ -240,7 +260,7 @@ A data-driven analysis of motorcycle listings to understand pricing, specificati
 
 An exploratory analysis of laptop products focused on pricing, specifications, brands, discounts, and market segmentation.
 
-**Tech Stack:**
+**Tech Stack:**  
 `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
 
 ---
@@ -273,26 +293,16 @@ with particular interest in:
 
 # 🎯 Career Interests
 
-I'm interested in opportunities related to:
-
 **Machine Learning Engineer • AI Engineer • Data Scientist • Data Analyst • Python Developer**
 
 ---
 
 # 📫 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/AnveshAIEngineer](https://github.com/AnveshAIEngineer)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.hackerrank.com/profile/anvesh_hirve_ai](https://www.hackerrank.com/profile/anvesh_hirve_ai)">
-&#x20;   \<img src="[https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/anvesh-hirve-873b90367/](https://www.linkedin.com/in/anvesh-hirve-873b90367/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnveshAIEngineer)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/anvesh_hirve_ai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anvesh-hirve-873b90367/)
 
 ---
 
-\<h3 align="center">Building with Data • Learning AI • Solving Problems 🚀\</h3>
+### Building with Data • Learning AI • Solving Problems 🚀
