@@ -18,7 +18,12 @@
 
 ---
 
-## 👨‍💻 About Me
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&text=About%20Me&fontSize=20&fontColor=ffffff&color=gradient&animation=fadeIn"/>
+
+</div>
+
 
 I'm **Anvesh Hirve**, an **AI & Data Science Engineer** focused on **Machine Learning, Data Analytics, Deep Learning, and Generative AI**.
 
@@ -34,7 +39,11 @@ I enjoy working with real-world datasets, building predictive models, analyzing 
 
 ---
 
-# 🛠️ Technical Skills
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&text=Technical%20Skills&fontSize=20&fontColor=ffffff&color=gradient&animation=fadeIn"/>
+
+</div>
 
 ### Programming & Databases
 
@@ -66,7 +75,11 @@ I enjoy working with real-world datasets, building predictive models, analyzing 
 
 ---
 
-# Featured Projects
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&text=Featured%20Projects&fontSize=20&fontColor=ffffff&color=gradient&animation=fadeIn"/>
+
+</div>
 
 ## NASA IMS Bearing Predictive Maintenance
 
@@ -143,7 +156,11 @@ An end-to-end machine learning system for predicting the probability of credit c
 
 ---
 
-# Data Analysis Projects
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&text=Data%20Analysis%20Projects&fontSize=20&fontColor=ffffff&color=gradient&animation=fadeIn"/>
+
+</div>
 
 ## Used Car Market Analysis
 
@@ -182,14 +199,22 @@ Exploratory analysis of laptop products focusing on pricing, specifications, bra
 
 ---
 
-# Certifications
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&text=Certifications&fontSize=20&fontColor=ffffff&color=gradient&animation=fadeIn"/>
+
+</div>
 
 - **Google Cloud Generative AI Leader** — Coursera
 - **Google Data Analytics** — Coursera
 
 ---
 
-# Currently Learning
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&text=Currently%20Learning&fontSize=20&fontColor=ffffff&color=gradient&animation=fadeIn"/>
+
+</div>
 
 ### Machine Learning → Deep Learning → NLP → Generative AI
 
