@@ -1,6 +1,16 @@
-# 👋 Hi, I'm Anvesh Hirve
+<div align="center">
 
-### AI & Data Science Engineer | Machine Learning | Data Analytics | Generative AI
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Anvesh%20Hirve&fontSize=55&fontAlignY=35&animation=fadeIn&fontColor=ffffff"/>
+
+</div>
+
+<div align="center">
+
+<a href="https://github.com/AnveshAIEngineer">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=AI+%26+Data+Science+Engineer;Machine+Learning+Engineer;Deep+Learning+%7C+NLP+%7C+Generative+AI;Building+Intelligent+Systems;Turning+Data+into+Intelligence" />
+</a>
+
+</div>
 
 [![GitHub](https://img.shields.io/badge/GitHub-AnveshAIEngineer-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnveshAIEngineer)
 [![HackerRank](https://img.shields.io/badge/HackerRank-Anvesh_Hirve_AI-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/anvesh_hirve_ai)
@@ -212,3 +222,9 @@ Currently exploring:
 ---
 
 ### Building with Data • Learning AI • Solving Problems 🚀
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer"/>
+
+</div>
